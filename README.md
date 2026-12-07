@@ -17,7 +17,7 @@
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=sejalkolhe28-sys&theme=radical&no-frame=false&no-bg=false&margin-w=4)
 
-### 🔝 Top Contributed Repo
+### 🔝 Top Contributed Repoo
 ![](https://github-contributor-stats.vercel.app/api?username=sejalkolhe28-sys&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
